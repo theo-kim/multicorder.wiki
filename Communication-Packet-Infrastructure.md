@@ -8,8 +8,7 @@ This page describes how the data packets are formatted that are sent from the Mu
 The basic data packet will look like this (refer to the key below for an explanation
 
 DEVICEID/STATUS/
+* DEVICEID: 6 byte unique identifier of the device, serves for validation of signal and for identification of the device by the application.  Follows the following real character format: ABC123 where "ABC" are ASCII characters and 1,2, and 3 are three separate integers between 0 and 255 each.
 
--DEVICEID: 6 byte unique identifier of the device, serves for validation of signal and for identification of the device by the application.  Follows the following real character format: ABC123 where "ABC" are ASCII characters and 1,2, and 3 are three separate integers between 0 and 255 each.
-
--STATUS: a 2 byte status indicator, indicating the status of the device.  The key is as follows:
-  -The first byte represents the activity status of the device
+* STATUS: a 2 byte status indicator, indicating the status of the device.  The key is as follows:
+   1. The first byte represents the activity status of the device, where the value is between 0 and 255, where 0 means no activity is currently being done by the device, and greather than zero corresponds to 
