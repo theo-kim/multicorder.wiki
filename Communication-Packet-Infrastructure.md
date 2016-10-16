@@ -7,7 +7,7 @@ This page describes how the data packets are formatted that are sent from the Mu
 
 The basic data packet will look like this (refer to the key below for an explanation
 
-DEVICEID/STATUS/MEASUREMENT.../CLOSURE
+> **DEVICEID/STATUS/MEASUREMENT.../CLOSURE**
 
 * DEVICEID: 6 byte unique identifier of the device, serves for validation of signal and for identification of the device by the application.  Follows the following real character format: ABC123 where "ABC" are ASCII characters and 1,2, and 3 are three separate integers between 0 and 255 each.
 
